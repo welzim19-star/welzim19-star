@@ -51,22 +51,6 @@ Here is a curated selection of open-source architectures demonstrating core engi
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/welzim19-star/capivara-emu">🎮 Capivara EMU</a></h4>
-      <p><em>High-Performance Multi-System Retro Emulation Engine for Android.</em></p>
-      <ul>
-        <li>C++20, Android NDK r26b, JNI, Libretro API, React 18</li>
-        <li>Galvanic isolation decoupling TypeScript UI from native rendering</li>
-        <li>Zero-copy direct framebuffer output to <code>SurfaceView</code> via GLES3</li>
-        <li>Reverse-engineered Sega Dreamcast VMS FAT binary filesystem</li>
-      </ul>
-      <p>
-        <a href="https://github.com/welzim19-star/capivara-emu/releases/latest"><img src="https://img.shields.io/badge/Release-APK%20Download-brightgreen?logo=android" alt="APK"></a>
-        <a href="https://github.com/welzim19-star/capivara-emu/actions/workflows/ci.yml"><img src="https://github.com/welzim19-star/capivara-emu/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-        <img src="https://img.shields.io/badge/Performance-60FPS%20Stable-brightgreen" alt="FPS">
-        <img src="https://img.shields.io/badge/Input%20Latency-%3C4.2ms-blue" alt="Latency">
-      </p>
-    </td>
-    <td width="50%" valign="top">
       <h4><a href="https://github.com/welzim19-star/zero-ping-mirror">⚡ ZeroPingMirror</a></h4>
       <p><em>Ultra-Low-Latency Android Screen Mirroring & Telemetry Engine.</em></p>
       <ul>
@@ -82,34 +66,19 @@ Here is a curated selection of open-source architectures demonstrating core engi
         <img src="https://img.shields.io/badge/CPU%20Usage-%3C3.5%25-blue" alt="CPU">
       </p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/welzim19-star/mario-physics-hook">🔧 Mario Physics Hook</a></h4>
-      <p><em>Native Memory Hook & Physics Engine Bridge for Elden Ring.</em></p>
+      <h4><a href="https://github.com/welzim19-star/pw-gestao-predial-showcase">🏗️ PW Gestão Predial</a></h4>
+      <p><em>Multi-Site Facilities Maintenance, Field Inventory &amp; Offline-First Android Showcase.</em></p>
       <ul>
-        <li>C++20, x86_64 assembly detours via MinHook, libsm64 core</li>
-        <li>Trampoline detours overriding Havok character controller memory</li>
-        <li>Multi-rate 30Hz-to-60Hz physics clock synchronization</li>
-        <li>Dynamic collision surface injection into process memory</li>
+        <li>FastAPI + PostgreSQL/SQLite backend paired with Kotlin + Jetpack Compose APK</li>
+        <li>Layered galvanic isolation: strict RBAC, atomic quotas &amp; immutable <code>AuditLedger</code></li>
+        <li>Idempotent offline <code>Outbox</code> sync queue and cross-client profile avatar sync</li>
+        <li>Executive monthly PDF reports and 5 customizable UI skins</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/Hook-MinHook%20x64-red" alt="Hook">
-        <img src="https://img.shields.io/badge/Target-AAA%20PE%20Process-purple" alt="Target">
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/welzim19-star/minebot-c2-engine">🤖 Minebot C2 Engine</a></h4>
-      <p><em>Autonomous Agent & Command & Control (C2) Orchestrator for Minecraft Java.</em></p>
-      <ul>
-        <li>Node.js 18+, Mineflayer, Socket.io, Express Web HUD</li>
-        <li>Anti-freeze subterranean mining routines and A* 3D navigation</li>
-        <li>Reactive combat, automatic threat mitigation, and weapon sorting</li>
-        <li>Zero-configuration LAN multicast UDP world discovery</li>
-      </ul>
-      <p>
-        <img src="https://img.shields.io/badge/Protocol-Mineflayer%20Java-green" alt="Protocol">
-        <img src="https://img.shields.io/badge/Interface-Dual%20CLI%20%2B%20Web-orange" alt="Interface">
+        <a href="https://pw-gestao-predial.onrender.com"><img src="https://img.shields.io/badge/Live%20Demo-Render-00C7B7?logo=render&logoColor=white" alt="Live Demo"></a>
+        <a href="https://github.com/welzim19-star/pw-gestao-predial-showcase"><img src="https://img.shields.io/badge/Showcase-Screenshots-blueviolet" alt="Showcase"></a>
+        <img src="https://img.shields.io/badge/Stack-FastAPI%20%2B%20Compose-blue" alt="Stack">
       </p>
     </td>
   </tr>
@@ -150,20 +119,6 @@ Here is a curated selection of open-source architectures demonstrating core engi
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/welzim19-star/bedrock-autonomous-agent">⚡ Bedrock Autonomous Agent</a></h4>
-      <p><em>Native UDP Protocol Agent & Finite State Machine for Bedrock Dedicated Server.</em></p>
-      <ul>
-        <li>Node.js, <code>bedrock-protocol</code>, UDP RakNet wire stream</li>
-        <li>Dynamic version negotiation for BDS 1.26.x releases</li>
-        <li>Exponential backoff reconnection logic preventing flood bans</li>
-        <li>Experimental research on packet-driven autonomous kinematics</li>
-      </ul>
-      <p>
-        <img src="https://img.shields.io/badge/Status-Experimental%20R%26D-orange" alt="Status">
-        <img src="https://img.shields.io/badge/Wire-Native%20UDP-blue" alt="Wire">
-      </p>
-    </td>
-    <td width="50%" valign="top">
       <h4><a href="https://github.com/welzim19-star/pw-opsdesk-showcase">🏢 PW OpsDesk Architecture</a></h4>
       <p><em>Enterprise Operations & ITSM Dispatch Architecture Showcase.</em></p>
       <ul>
@@ -179,24 +134,50 @@ Here is a curated selection of open-source architectures demonstrating core engi
         <img src="https://img.shields.io/badge/Standard-Cherwell%20Compliant-blue" alt="Standard">
       </p>
     </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/welzim19-star/mario-physics-hook">🔧 Mario Physics Hook</a></h4>
+      <p><em>Native Memory Hook & Physics Engine Bridge for Elden Ring.</em></p>
+      <ul>
+        <li>C++20, x86_64 assembly detours via MinHook, libsm64 core</li>
+        <li>Trampoline detours overriding Havok character controller memory</li>
+        <li>Multi-rate 30Hz-to-60Hz physics clock synchronization</li>
+        <li>Dynamic collision surface injection into process memory</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Hook-MinHook%20x64-red" alt="Hook">
+        <img src="https://img.shields.io/badge/Target-AAA%20PE%20Process-purple" alt="Target">
+      </p>
+    </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/welzim19-star/pw-gestao-predial-showcase">🏗️ PW Gestão Predial</a></h4>
-      <p><em>Multi-Site Facilities Maintenance, Field Inventory &amp; Offline-First Android Showcase.</em></p>
+      <h4><a href="https://github.com/welzim19-star/minebot-c2-engine">🤖 Minebot C2 Engine</a></h4>
+      <p><em>Autonomous Agent & Command & Control (C2) Orchestrator for Minecraft Java.</em></p>
       <ul>
-        <li>FastAPI + PostgreSQL/SQLite backend paired with Kotlin + Jetpack Compose APK</li>
-        <li>Layered galvanic isolation: strict RBAC, atomic quotas &amp; immutable <code>AuditLedger</code></li>
-        <li>Idempotent offline <code>Outbox</code> sync queue and cross-client profile avatar sync</li>
-        <li>Executive monthly PDF reports and 5 customizable UI skins</li>
+        <li>Node.js 18+, Mineflayer, Socket.io, Express Web HUD</li>
+        <li>Anti-freeze subterranean mining routines and A* 3D navigation</li>
+        <li>Reactive combat, automatic threat mitigation, and weapon sorting</li>
+        <li>Zero-configuration LAN multicast UDP world discovery</li>
       </ul>
       <p>
-        <a href="https://pw-gestao-predial.onrender.com"><img src="https://img.shields.io/badge/Live%20Demo-Render-00C7B7?logo=render&logoColor=white" alt="Live Demo"></a>
-        <a href="https://github.com/welzim19-star/pw-gestao-predial-showcase"><img src="https://img.shields.io/badge/Showcase-Screenshots-blueviolet" alt="Showcase"></a>
-        <img src="https://img.shields.io/badge/Stack-FastAPI%20%2B%20Compose-blue" alt="Stack">
+        <img src="https://img.shields.io/badge/Protocol-Mineflayer%20Java-green" alt="Protocol">
+        <img src="https://img.shields.io/badge/Interface-Dual%20CLI%20%2B%20Web-orange" alt="Interface">
       </p>
     </td>
-    <td width="50%" valign="top"></td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/welzim19-star/bedrock-autonomous-agent">⚡ Bedrock Autonomous Agent</a></h4>
+      <p><em>Native UDP Protocol Agent & Finite State Machine for Bedrock Dedicated Server.</em></p>
+      <ul>
+        <li>Node.js, <code>bedrock-protocol</code>, UDP RakNet wire stream</li>
+        <li>Dynamic version negotiation for BDS 1.26.x releases</li>
+        <li>Exponential backoff reconnection logic preventing flood bans</li>
+        <li>Experimental research on packet-driven autonomous kinematics</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Status-Experimental%20R%26D-orange" alt="Status">
+        <img src="https://img.shields.io/badge/Wire-Native%20UDP-blue" alt="Wire">
+      </p>
+    </td>
   </tr>
 </table>
 
@@ -214,7 +195,7 @@ Here is a curated selection of open-source architectures demonstrating core engi
 
 ### 🌐 Enterprise Governance & Commercial Systems
 
-For enterprise architectures, mission-critical field operations systems, and private B2B platforms, visit the **[PW-SYSTEM](https://github.com/PW-SYSTEM)** organization. Production business rules, private microservices, and proprietary inspection suites are maintained under strict enterprise governance.
+For enterprise architectures, mission-critical field operations systems, and private B2B platforms, visit the **[PW-SYSTEM](https://github.com/PW-SYSTEM)** organization. Production business rules, private microservices, and commercial mobile products (including **Capivara EMU**, a high-performance C++20/NDK Android emulation engine being prepared for Google Play) are maintained under private governance.
 
 ---
 

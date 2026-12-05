@@ -51,22 +51,6 @@ Seleção de projetos de código aberto que demonstram competências práticas d
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/welzim19-star/capivara-emu">🎮 Capivara EMU</a></h4>
-      <p><em>Motor de Emulação Retrô Multi-Sistemas de Alta Performance para Android.</em></p>
-      <ul>
-        <li>C++20, Android NDK r26b, JNI, API Libretro, React 18</li>
-        <li>Isolamento galvânico desacoplando a UI TypeScript do pipeline nativo</li>
-        <li>Renderização direta no <code>SurfaceView</code> via texturas GLES3 sem cópia</li>
-        <li>Engenharia reversa do sistema de arquivos FAT binário do Sega Dreamcast VMU</li>
-      </ul>
-      <p>
-        <a href="https://github.com/welzim19-star/capivara-emu/releases/latest"><img src="https://img.shields.io/badge/Release-APK%20Download-brightgreen?logo=android" alt="APK"></a>
-        <a href="https://github.com/welzim19-star/capivara-emu/actions/workflows/ci.yml"><img src="https://github.com/welzim19-star/capivara-emu/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-        <img src="https://img.shields.io/badge/Performance-60FPS%20Est%C3%A1vel-brightgreen" alt="FPS">
-        <img src="https://img.shields.io/badge/Lat%C3%AAncia%20de%20Entrada-%3C4.2ms-blue" alt="Latência">
-      </p>
-    </td>
-    <td width="50%" valign="top">
       <h4><a href="https://github.com/welzim19-star/zero-ping-mirror">⚡ ZeroPingMirror</a></h4>
       <p><em>Motor de Espelhamento de Tela Android e Telemetria em Tempo Real com Latência Ultrabaixa.</em></p>
       <ul>
@@ -82,34 +66,19 @@ Seleção de projetos de código aberto que demonstram competências práticas d
         <img src="https://img.shields.io/badge/Uso%20de%20CPU-%3C3.5%25-blue" alt="CPU">
       </p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/welzim19-star/mario-physics-hook">🔧 Mario Physics Hook</a></h4>
-      <p><em>Hook de Memória Nativo em C++ e Ponte de Física para Elden Ring.</em></p>
+      <h4><a href="https://github.com/welzim19-star/pw-gestao-predial-showcase">🏗️ PW Gestão Predial</a></h4>
+      <p><em>Gestão Predial Multiunidade, Estoque em Campo e App Android Offline-First.</em></p>
       <ul>
-        <li>C++20, detours de assembly x86_64 via MinHook, core libsm64</li>
-        <li>Trampolins interceptando a memória do Havok Character Controller</li>
-        <li>Sincronização de relógio de física multi-taxa (30Hz para 60Hz)</li>
-        <li>Injeção dinâmica de malhas de colisão na memória do processo</li>
+        <li>Back-end FastAPI + PostgreSQL/SQLite integrado a APK Kotlin + Jetpack Compose</li>
+        <li>Isolamento galvânico em camadas: RBAC estrito, cotas atômicas e <code>AuditLedger</code> imutável</li>
+        <li>Fila offline idempotente <code>Outbox</code> e sincronização de avatar entre Web e APK</li>
+        <li>Relatórios mensais executivos em PDF e 5 temas visuais personalizáveis</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/Hook-MinHook%20x64-red" alt="Hook">
-        <img src="https://img.shields.io/badge/Alvo-Processo%20AAA%20PE-purple" alt="Alvo">
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/welzim19-star/minebot-c2-engine">🤖 Minebot C2 Engine</a></h4>
-      <p><em>Agente Autônomo e Orquestrador Command & Control (C2) para Minecraft Java.</em></p>
-      <ul>
-        <li>Node.js 18+, Mineflayer, Socket.io, HUD Web Express</li>
-        <li>Rotinas de mineração subterrânea anti-freeze e pathfinding 3D A*</li>
-        <li>Combate reativo, mitigação de ameaças e seleção de armas</li>
-        <li>Autodescoberta sem configuração em LAN via broadcast UDP</li>
-      </ul>
-      <p>
-        <img src="https://img.shields.io/badge/Protocolo-Mineflayer%20Java-green" alt="Protocolo">
-        <img src="https://img.shields.io/badge/Interface-Dual%20CLI%20%2B%20Web-orange" alt="Interface">
+        <a href="https://pw-gestao-predial.onrender.com"><img src="https://img.shields.io/badge/Demo%20ao%20Vivo-Render-00C7B7?logo=render&logoColor=white" alt="Demo ao Vivo"></a>
+        <a href="https://github.com/welzim19-star/pw-gestao-predial-showcase"><img src="https://img.shields.io/badge/Vitrine-Capturas-blueviolet" alt="Vitrine"></a>
+        <img src="https://img.shields.io/badge/Stack-FastAPI%20%2B%20Compose-blue" alt="Stack">
       </p>
     </td>
   </tr>
@@ -150,20 +119,6 @@ Seleção de projetos de código aberto que demonstram competências práticas d
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/welzim19-star/bedrock-autonomous-agent">⚡ Bedrock Autonomous Agent</a></h4>
-      <p><em>Agente Nativo UDP e Máquina de Estados para Bedrock Dedicated Server (BDS).</em></p>
-      <ul>
-        <li>Node.js, <code>bedrock-protocol</code>, stream binário UDP RakNet</li>
-        <li>Negociação dinâmica de versões para servidores BDS 1.26.x</li>
-        <li>Lógica de reconexão com backoff exponencial contra flood</li>
-        <li>Pesquisa experimental em cinemática autônoma orientada a pacotes</li>
-      </ul>
-      <p>
-        <img src="https://img.shields.io/badge/Status-Pesquisa%20Experimental-orange" alt="Status">
-        <img src="https://img.shields.io/badge/Wire-UDP%20Nativo-blue" alt="Wire">
-      </p>
-    </td>
-    <td width="50%" valign="top">
       <h4><a href="https://github.com/welzim19-star/pw-opsdesk-showcase">🏢 Arquitetura PW OpsDesk</a></h4>
       <p><em>Especificação Arquitetural de Central Operacional e Despacho de Campo B2B.</em></p>
       <ul>
@@ -179,24 +134,50 @@ Seleção de projetos de código aberto que demonstram competências práticas d
         <img src="https://img.shields.io/badge/Padr%C3%A3o-Compat%C3%ADvel%20Cherwell-blue" alt="Padrão">
       </p>
     </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/welzim19-star/mario-physics-hook">🔧 Mario Physics Hook</a></h4>
+      <p><em>Hook de Memória Nativo em C++ e Ponte de Física para Elden Ring.</em></p>
+      <ul>
+        <li>C++20, detours de assembly x86_64 via MinHook, core libsm64</li>
+        <li>Trampolins interceptando a memória do Havok Character Controller</li>
+        <li>Sincronização de relógio de física multi-taxa (30Hz para 60Hz)</li>
+        <li>Injeção dinâmica de malhas de colisão na memória do processo</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Hook-MinHook%20x64-red" alt="Hook">
+        <img src="https://img.shields.io/badge/Alvo-Processo%20AAA%20PE-purple" alt="Alvo">
+      </p>
+    </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/welzim19-star/pw-gestao-predial-showcase">🏗️ PW Gestão Predial</a></h4>
-      <p><em>Gestão Predial Multiunidade, Estoque em Campo e App Android Offline-First.</em></p>
+      <h4><a href="https://github.com/welzim19-star/minebot-c2-engine">🤖 Minebot C2 Engine</a></h4>
+      <p><em>Agente Autônomo e Orquestrador Command & Control (C2) para Minecraft Java.</em></p>
       <ul>
-        <li>Back-end FastAPI + PostgreSQL/SQLite integrado a APK Kotlin + Jetpack Compose</li>
-        <li>Isolamento galvânico em camadas: RBAC estrito, cotas atômicas e <code>AuditLedger</code> imutável</li>
-        <li>Fila offline idempotente <code>Outbox</code> e sincronização de avatar entre Web e APK</li>
-        <li>Relatórios mensais executivos em PDF e 5 temas visuais personalizáveis</li>
+        <li>Node.js 18+, Mineflayer, Socket.io, HUD Web Express</li>
+        <li>Rotinas de mineração subterrânea anti-freeze e pathfinding 3D A*</li>
+        <li>Combate reativo, mitigação de ameaças e seleção de armas</li>
+        <li>Autodescoberta sem configuração em LAN via broadcast UDP</li>
       </ul>
       <p>
-        <a href="https://pw-gestao-predial.onrender.com"><img src="https://img.shields.io/badge/Demo%20ao%20Vivo-Render-00C7B7?logo=render&logoColor=white" alt="Demo ao Vivo"></a>
-        <a href="https://github.com/welzim19-star/pw-gestao-predial-showcase"><img src="https://img.shields.io/badge/Vitrine-Capturas-blueviolet" alt="Vitrine"></a>
-        <img src="https://img.shields.io/badge/Stack-FastAPI%20%2B%20Compose-blue" alt="Stack">
+        <img src="https://img.shields.io/badge/Protocolo-Mineflayer%20Java-green" alt="Protocolo">
+        <img src="https://img.shields.io/badge/Interface-Dual%20CLI%20%2B%20Web-orange" alt="Interface">
       </p>
     </td>
-    <td width="50%" valign="top"></td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/welzim19-star/bedrock-autonomous-agent">⚡ Bedrock Autonomous Agent</a></h4>
+      <p><em>Agente Nativo UDP e Máquina de Estados para Bedrock Dedicated Server (BDS).</em></p>
+      <ul>
+        <li>Node.js, <code>bedrock-protocol</code>, stream binário UDP RakNet</li>
+        <li>Negociação dinâmica de versões para servidores BDS 1.26.x</li>
+        <li>Lógica de reconexão com backoff exponencial contra flood</li>
+        <li>Pesquisa experimental em cinemática autônoma orientada a pacotes</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Status-Pesquisa%20Experimental-orange" alt="Status">
+        <img src="https://img.shields.io/badge/Wire-UDP%20Nativo-blue" alt="Wire">
+      </p>
+    </td>
   </tr>
 </table>
 
@@ -214,7 +195,7 @@ Seleção de projetos de código aberto que demonstram competências práticas d
 
 ### 🌐 Governança Corporativa & Sistemas Comerciais
 
-Para explorar as arquiteturas corporativas, sistemas de operações de campo em missões críticas e plataformas B2B privadas, acesse a organização **[PW-SYSTEM](https://github.com/PW-SYSTEM)**. Regras de negócio de produção, microsserviços privados e suítes de inspeção proprietárias são mantidos sob governança corporativa estrita.
+Para explorar as arquiteturas corporativas, sistemas de operações de campo em missões críticas e plataformas B2B privadas, acesse a organização **[PW-SYSTEM](https://github.com/PW-SYSTEM)**. Regras de negócio de produção, microsserviços privados e produtos mobile comerciais (incluindo o **Capivara EMU**, motor de emulação Android em C++20/NDK em preparação para a Google Play) são mantidos sob governança privada.
 
 ---
 
