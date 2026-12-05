@@ -6,7 +6,7 @@
   <img src="assets/banner.svg" alt="Wel - Engenheiro de Software Android &amp; Sistemas" width="100%" />
   <br/><br/>
   <a href="https://github.com/welzim19-star">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=00FF66&center=true&vCenter=true&width=750&lines=Engenheiro+Android+%26+Sistemas:+Compose+ao+NDK+r26;C%2B%2B20+%2F+JNI+%E2%80%A2+Clean+Architecture+%E2%80%A2+MVI%2FMVVM;Streaming+1080p60+por+Hardware+(Sub-12ms+Zero-Copy);Arquiteturas+Fail-Secure+%E2%80%A2+DevSecOps+Padr%C3%A3o+Banc%C3%A1rio" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=00FF66&center=true&vCenter=true&width=750&lines=Engenheiro+Android+%26+Sistemas:+Compose+ao+NDK+r26;C%2B%2B20+%2F+JNI+%E2%80%A2+Clean+Architecture+%E2%80%A2+MVI%2FMVVM;Streaming+1080p60+por+Hardware+(Zero-Copy);Arquiteturas+Fail-Secure+%E2%80%A2+DevSecOps" alt="Typing SVG" />
   </a>
   <br/><br/>
   <p>
@@ -22,7 +22,7 @@
 
 ### 🛡️ Filosofia de Engenharia & Pilares Centrais
 
-Desenvolvo software resiliente e auditável com forte ênfase em programação defensiva, aceleração direta por hardware e paradigmas de Confiança Zero (*Zero Trust*).
+Desenvolvo software resiliente com forte ênfase em programação defensiva, aceleração direta por hardware e design security-first.
 
 * **Isolamento Galvânico & Desacoplamento:** Separação estrita entre fronteiras públicas não confiáveis e a lógica interna de execução, mitigando falhas sistêmicas em cascata.
 * **Padrões Seguros de Falha (*Fail-Secure* & *Fail-Closed*):** Qualquer anomalia criptográfica, falha de asserção ou validação de fronteira encerra a conexão imediatamente, sem expor rastros da infraestrutura.
@@ -56,14 +56,12 @@ Seleção de projetos de código aberto que demonstram competências práticas d
       <ul>
         <li>Kotlin 1.9+, Android 14 (API 34), MediaCodec, WebSockets</li>
         <li>Codificação H.264 1080p60 acelerada diretamente por hardware na GPU</li>
-        <li>Latência de transmissão sub-frame (11,4 ms) em rede local</li>
+        <li>Transmissão de baixa latência em rede local</li>
         <li>Captura de tela zero-copy via <code>MediaProjection</code> nativo do Android</li>
       </ul>
       <p>
         <a href="https://github.com/welzim19-star/zero-ping-mirror/releases/latest"><img src="https://img.shields.io/badge/Release-Download%20APK-brightgreen?logo=android" alt="APK"></a>
         <a href="https://github.com/welzim19-star/zero-ping-mirror/actions/workflows/build-apk.yml"><img src="https://github.com/welzim19-star/zero-ping-mirror/actions/workflows/build-apk.yml/badge.svg" alt="CI"></a>
-        <img src="https://img.shields.io/badge/Lat%C3%AAncia-11.4ms-brightgreen" alt="Latência">
-        <img src="https://img.shields.io/badge/Uso%20de%20CPU-%3C3.5%25-blue" alt="CPU">
       </p>
     </td>
     <td width="50%" valign="top">
@@ -85,7 +83,7 @@ Seleção de projetos de código aberto que demonstram competências práticas d
   <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/welzim19-star/archon-v">🛡️ Archon-V</a></h4>
-      <p><em>Interceptor de Segurança e API Gateway de Alta Disponibilidade para Padrão Bancário.</em></p>
+      <p><em>Interceptor de Segurança e API Gateway de Alta Disponibilidade.</em></p>
       <ul>
         <li>FastAPI, Python 3.12+, Uvicorn</li>
         <li>Defesa contra ameaças com Token Bucket O(1) e validador de políticas ABAC</li>
@@ -95,7 +93,6 @@ Seleção de projetos de código aberto que demonstram competências práticas d
       <p>
         <a href="https://archon-v-playground.onrender.com"><img src="https://img.shields.io/badge/Demo%20ao%20Vivo-Playground-00C7B7?logo=render&logoColor=white" alt="Demo ao Vivo"></a>
         <a href="https://github.com/welzim19-star/archon-v/actions/workflows/ci.yml"><img src="https://github.com/welzim19-star/archon-v/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-        <img src="https://img.shields.io/badge/Cobertura-%3E85%25-brightgreen" alt="Cobertura">
         <img src="https://img.shields.io/badge/SAST-Bandit%20Aprovado-blue" alt="Bandit">
       </p>
     </td>
@@ -112,7 +109,6 @@ Seleção de projetos de código aberto que demonstram competências práticas d
         <a href="https://bastion-core-dashboard.onrender.com"><img src="https://img.shields.io/badge/Demo%20ao%20Vivo-Console-00C7B7?logo=render&logoColor=white" alt="Demo ao Vivo"></a>
         <a href="https://github.com/welzim19-star/bastion-core/releases/latest"><img src="https://img.shields.io/badge/Release-Windows%20EXE-blue?logo=windows" alt="EXE"></a>
         <a href="https://github.com/welzim19-star/bastion-core/actions/workflows/ci.yml"><img src="https://github.com/welzim19-star/bastion-core/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-        <img src="https://img.shields.io/badge/Testes-13%20Aprovados-brightgreen" alt="Testes">
         <img src="https://img.shields.io/badge/Persist%C3%AAncia-SQLite%20WAL-blue" alt="Persistência">
       </p>
     </td>
@@ -130,8 +126,6 @@ Seleção de projetos de código aberto que demonstram competências práticas d
       <p>
         <a href="https://pw-opsdesk-showcase.onrender.com"><img src="https://img.shields.io/badge/Demo%20ao%20Vivo-OpsDesk-00C7B7?logo=render&logoColor=white" alt="Demo ao Vivo"></a>
         <a href="https://github.com/welzim19-star/pw-opsdesk-showcase#-vitrine-operacional-em-produ%C3%A7%C3%A3o"><img src="https://img.shields.io/badge/Vitrine-Prints%20Reais-blueviolet" alt="Prints"></a>
-        <img src="https://img.shields.io/badge/SLA-%3E12k%20msg%2Fseg-brightgreen" alt="SLA">
-        <img src="https://img.shields.io/badge/Padr%C3%A3o-Compat%C3%ADvel%20Cherwell-blue" alt="Padrão">
       </p>
     </td>
     <td width="50%" valign="top">
@@ -195,7 +189,7 @@ Seleção de projetos de código aberto que demonstram competências práticas d
 
 ### 🌐 Governança Corporativa & Sistemas Comerciais
 
-Para explorar as arquiteturas corporativas, sistemas de operações de campo em missões críticas e plataformas B2B privadas, acesse a organização **[PW-SYSTEM](https://github.com/PW-SYSTEM)**. Regras de negócio de produção, microsserviços privados e produtos mobile comerciais (incluindo o **Capivara EMU**, motor de emulação Android em C++20/NDK em preparação para a Google Play) são mantidos sob governança privada.
+Para explorar as arquiteturas corporativas, sistemas de operações de campo e plataformas B2B privadas, acesse a organização **[PW-SYSTEM](https://github.com/PW-SYSTEM)**. Regras de negócio de produção, microsserviços privados e produtos mobile comerciais (incluindo o **Capivara EMU**, motor de emulação Android em C++20/NDK em preparação para a Google Play) são mantidos sob governança privada.
 
 ---
 
