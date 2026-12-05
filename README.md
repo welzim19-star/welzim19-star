@@ -6,7 +6,7 @@
   <img src="assets/banner.svg" alt="Wel - Systems &amp; Low-Level Software Engineer" width="100%" />
   <br/><br/>
   <a href="https://github.com/welzim19-star">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=00FF66&center=true&vCenter=true&width=750&lines=Android+%26+Systems+Engineer:+Jetpack+Compose+to+NDK+r26;C%2B%2B20+%2F+JNI+%E2%80%A2+Clean+Architecture+%E2%80%A2+MVI%2FMVVM;Hardware-Accelerated+1080p60+Streaming+(Sub-12ms+Zero-Copy);Fail-Secure+Architectures+%E2%80%A2+Bank-Grade+DevSecOps" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=00FF66&center=true&vCenter=true&width=750&lines=Android+%26+Systems+Engineer:+Jetpack+Compose+to+NDK+r26;C%2B%2B20+%2F+JNI+%E2%80%A2+Clean+Architecture+%E2%80%A2+MVI%2FMVVM;Hardware-Accelerated+1080p60+Streaming+(Zero-Copy);Fail-Secure+Architectures+%E2%80%A2+DevSecOps" alt="Typing SVG" />
   </a>
   <br/><br/>
   <p>
@@ -22,7 +22,7 @@
 
 ### 🛡️ Engineering Philosophy & Core Pillars
 
-I engineer resilient, audit-grade software with a strong focus on defensive programming, hardware acceleration, and zero-trust paradigms.
+I engineer resilient software with a strong focus on defensive programming, hardware acceleration, and security-first design.
 
 * **Galvanic Decoupling & Isolation:** Strict separation between untrusted public boundaries and internal execution logic, preventing systemic cascading failures.
 * **Fail-Secure & Fail-Closed Defaults:** Every assertion, boundary anomaly, or cryptographic validation failure drops operations immediately without leaking execution footprints.
@@ -56,14 +56,12 @@ Here is a curated selection of open-source architectures demonstrating core engi
       <ul>
         <li>Kotlin 1.9+, Android 14 (API 34), MediaCodec, WebSockets</li>
         <li>Hardware-accelerated 1080p60 H.264 encoding directly on GPU</li>
-        <li>Sub-frame transmission latency (11.4ms) over local networks</li>
+        <li>Low-latency transmission over local networks</li>
         <li>Zero-copy screen capture via OS <code>MediaProjection</code></li>
       </ul>
       <p>
         <a href="https://github.com/welzim19-star/zero-ping-mirror/releases/latest"><img src="https://img.shields.io/badge/Release-APK%20Download-brightgreen?logo=android" alt="APK"></a>
         <a href="https://github.com/welzim19-star/zero-ping-mirror/actions/workflows/build-apk.yml"><img src="https://github.com/welzim19-star/zero-ping-mirror/actions/workflows/build-apk.yml/badge.svg" alt="CI"></a>
-        <img src="https://img.shields.io/badge/Latency-11.4ms-brightgreen" alt="Latency">
-        <img src="https://img.shields.io/badge/CPU%20Usage-%3C3.5%25-blue" alt="CPU">
       </p>
     </td>
     <td width="50%" valign="top">
@@ -85,7 +83,7 @@ Here is a curated selection of open-source architectures demonstrating core engi
   <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/welzim19-star/archon-v">🛡️ Archon-V</a></h4>
-      <p><em>Bank-Grade High-Availability Security Interceptor & API Gateway.</em></p>
+      <p><em>High-Availability Security Interceptor & API Gateway.</em></p>
       <ul>
         <li>FastAPI, Python 3.12+, Uvicorn</li>
         <li>O(1) Token-Bucket threat shield and ABAC policy validator</li>
@@ -95,7 +93,6 @@ Here is a curated selection of open-source architectures demonstrating core engi
       <p>
         <a href="https://archon-v-playground.onrender.com"><img src="https://img.shields.io/badge/Live%20Demo-Playground-00C7B7?logo=render&logoColor=white" alt="Live Demo"></a>
         <a href="https://github.com/welzim19-star/archon-v/actions/workflows/ci.yml"><img src="https://github.com/welzim19-star/archon-v/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-        <img src="https://img.shields.io/badge/Coverage-%3E85%25-brightgreen" alt="Coverage">
         <img src="https://img.shields.io/badge/SAST-Bandit%20Pass-blue" alt="Bandit">
       </p>
     </td>
@@ -112,7 +109,6 @@ Here is a curated selection of open-source architectures demonstrating core engi
         <a href="https://bastion-core-dashboard.onrender.com"><img src="https://img.shields.io/badge/Live%20Demo-Console-00C7B7?logo=render&logoColor=white" alt="Live Demo"></a>
         <a href="https://github.com/welzim19-star/bastion-core/releases/latest"><img src="https://img.shields.io/badge/Release-Windows%20EXE-blue?logo=windows" alt="EXE"></a>
         <a href="https://github.com/welzim19-star/bastion-core/actions/workflows/ci.yml"><img src="https://github.com/welzim19-star/bastion-core/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-        <img src="https://img.shields.io/badge/Tests-13%20Passing-brightgreen" alt="Tests">
         <img src="https://img.shields.io/badge/Persistence-SQLite%20WAL-blue" alt="Persistence">
       </p>
     </td>
@@ -130,8 +126,6 @@ Here is a curated selection of open-source architectures demonstrating core engi
       <p>
         <a href="https://pw-opsdesk-showcase.onrender.com"><img src="https://img.shields.io/badge/Live%20Demo-OpsDesk-00C7B7?logo=render&logoColor=white" alt="Live Demo"></a>
         <a href="https://github.com/welzim19-star/pw-opsdesk-showcase#-production-operational-showcase"><img src="https://img.shields.io/badge/Showcase-Live%20Screenshots-blueviolet" alt="Screenshots"></a>
-        <img src="https://img.shields.io/badge/SLA-%3E12k%20msg%2Fsec-brightgreen" alt="SLA">
-        <img src="https://img.shields.io/badge/Standard-Cherwell%20Compliant-blue" alt="Standard">
       </p>
     </td>
     <td width="50%" valign="top">
@@ -195,7 +189,7 @@ Here is a curated selection of open-source architectures demonstrating core engi
 
 ### 🌐 Enterprise Governance & Commercial Systems
 
-For enterprise architectures, mission-critical field operations systems, and private B2B platforms, visit the **[PW-SYSTEM](https://github.com/PW-SYSTEM)** organization. Production business rules, private microservices, and commercial mobile products (including **Capivara EMU**, a high-performance C++20/NDK Android emulation engine being prepared for Google Play) are maintained under private governance.
+For enterprise architectures, field operations systems, and private B2B platforms, visit the **[PW-SYSTEM](https://github.com/PW-SYSTEM)** organization. Production business rules, private microservices, and commercial mobile products (including **Capivara EMU**, a high-performance C++20/NDK Android emulation engine being prepared for Google Play) are maintained under private governance.
 
 ---
 
