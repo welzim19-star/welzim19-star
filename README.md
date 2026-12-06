@@ -6,7 +6,7 @@
   <img src="assets/banner.svg" alt="Wel - Systems &amp; Low-Level Software Engineer" width="100%" />
   <br/><br/>
   <a href="https://github.com/welzim19-star">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=00FF66&center=true&vCenter=true&width=750&lines=Android+%26+Systems+Engineer:+Jetpack+Compose+to+NDK+r26;C%2B%2B20+%2F+JNI+%E2%80%A2+Clean+Architecture+%E2%80%A2+MVI%2FMVVM;Hardware-Accelerated+1080p60+Streaming+(Zero-Copy);Fail-Secure+Architectures+%E2%80%A2+DevSecOps" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=00FF66&center=true&vCenter=true&width=750&lines=Android+%26+Systems+Engineer:+Jetpack+Compose+to+NDK+r26;C%2B%2B20+%2F+JNI+%E2%80%A2+Clean+Architecture+%E2%80%A2+MVI%2FMVVM;Hardware-accelerated+streaming+(MediaCodec);Fail-Secure+Architectures+%E2%80%A2+DevSecOps" alt="Typing SVG" />
   </a>
   <br/><br/>
   <p>
@@ -36,7 +36,7 @@ I engineer resilient software with a strong focus on defensive programming, hard
 | Domain | Core Technologies & Tooling | Architectural Patterns |
 | :--- | :--- | :--- |
 | **Modern Android (High-Level)** | Kotlin (Coroutines, StateFlow), Jetpack Compose, Android 14 (API 34), Hilt (DI), Room, Retrofit, WorkManager, Scoped Storage (SAF) | Clean Architecture, MVI / MVVM, Reactive State Streams, Offline-First Sync |
-| **Native & Low-Level Systems** | C++20, Android NDK (r26b), JNI (Java Native Interface), MediaCodec (GPU H.264), OpenGL ES 3.0, POSIX, `mmap`, MinHook x64 | Zero-Copy Direct Framebuffers, Sub-12ms Streaming, Memory-Mapped FAT FS, Native ABIs |
+| **Native & Low-Level Systems** | C++20, Android NDK (r26b), JNI (Java Native Interface), MediaCodec (GPU H.264), OpenGL ES 3.0, POSIX, `mmap`, MinHook x64 | Zero-Copy Direct Framebuffers, Low-latency streaming, Memory-Mapped FAT FS, Native ABIs |
 | **Security & DevSecOps** | Automated CI/CD (GitHub Actions), KMS Envelope Encryption, AES-256-GCM, HMAC, Bandit SAST, Ruff, Pytest | Zero-Trust Gates, Fail-Secure Defaults, Cryptographic Ledgers (SHA-256 Chained) |
 | **Backend & Distributed** | Python 3.12+ (FastAPI, Asyncio), Node.js (ESM), WebSockets (Socket.io), RESTful APIs | Event-Driven Microservices, Token-Bucket Rate Limiting, ABAC Governance |
 | **Storage & Persistence** | SQLite (WAL Mode), PostgreSQL, Redis, In-Memory Ring Buffers | ACID Atomic Journaling, Idempotent Event Reconciliation, High-Throughput I/O |
@@ -110,66 +110,6 @@ Here is a curated selection of open-source architectures demonstrating core engi
         <a href="https://github.com/welzim19-star/bastion-core/releases/latest"><img src="https://img.shields.io/badge/Release-Windows%20EXE-blue?logo=windows" alt="EXE"></a>
         <a href="https://github.com/welzim19-star/bastion-core/actions/workflows/ci.yml"><img src="https://github.com/welzim19-star/bastion-core/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
         <img src="https://img.shields.io/badge/Persistence-SQLite%20WAL-blue" alt="Persistence">
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/welzim19-star/pw-opsdesk-showcase">🏢 PW OpsDesk Architecture</a></h4>
-      <p><em>Enterprise Operations & ITSM Dispatch Architecture Showcase.</em></p>
-      <ul>
-        <li>Event-driven architecture with Socket.io and Node.js ESM</li>
-        <li>Granular RBAC governance (Operator, Supervisor, Administrator)</li>
-        <li>Offline-first SQLite WAL queue with idempotent reconciliation</li>
-        <li>Biometric and forensic audit trail sealed with GPS and device hashes</li>
-      </ul>
-      <p>
-        <a href="https://pw-opsdesk-showcase.onrender.com"><img src="https://img.shields.io/badge/Live%20Demo-OpsDesk-00C7B7?logo=render&logoColor=white" alt="Live Demo"></a>
-        <a href="https://github.com/welzim19-star/pw-opsdesk-showcase#-production-operational-showcase"><img src="https://img.shields.io/badge/Showcase-Live%20Screenshots-blueviolet" alt="Screenshots"></a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/welzim19-star/mario-physics-hook">🔧 Mario Physics Hook</a></h4>
-      <p><em>Native Memory Hook & Physics Engine Bridge for Elden Ring.</em></p>
-      <ul>
-        <li>C++20, x86_64 assembly detours via MinHook, libsm64 core</li>
-        <li>Trampoline detours overriding Havok character controller memory</li>
-        <li>Multi-rate 30Hz-to-60Hz physics clock synchronization</li>
-        <li>Dynamic collision surface injection into process memory</li>
-      </ul>
-      <p>
-        <img src="https://img.shields.io/badge/Hook-MinHook%20x64-red" alt="Hook">
-        <img src="https://img.shields.io/badge/Target-AAA%20PE%20Process-purple" alt="Target">
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/welzim19-star/minebot-c2-engine">🤖 Minebot C2 Engine</a></h4>
-      <p><em>Autonomous Agent & Command & Control (C2) Orchestrator for Minecraft Java.</em></p>
-      <ul>
-        <li>Node.js 18+, Mineflayer, Socket.io, Express Web HUD</li>
-        <li>Anti-freeze subterranean mining routines and A* 3D navigation</li>
-        <li>Reactive combat, automatic threat mitigation, and weapon sorting</li>
-        <li>Zero-configuration LAN multicast UDP world discovery</li>
-      </ul>
-      <p>
-        <img src="https://img.shields.io/badge/Protocol-Mineflayer%20Java-green" alt="Protocol">
-        <img src="https://img.shields.io/badge/Interface-Dual%20CLI%20%2B%20Web-orange" alt="Interface">
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/welzim19-star/bedrock-autonomous-agent">⚡ Bedrock Autonomous Agent</a></h4>
-      <p><em>Native UDP Protocol Agent & Finite State Machine for Bedrock Dedicated Server.</em></p>
-      <ul>
-        <li>Node.js, <code>bedrock-protocol</code>, UDP RakNet wire stream</li>
-        <li>Dynamic version negotiation for BDS 1.26.x releases</li>
-        <li>Exponential backoff reconnection logic preventing flood bans</li>
-        <li>Experimental research on packet-driven autonomous kinematics</li>
-      </ul>
-      <p>
-        <img src="https://img.shields.io/badge/Status-Experimental%20R%26D-orange" alt="Status">
-        <img src="https://img.shields.io/badge/Wire-Native%20UDP-blue" alt="Wire">
       </p>
     </td>
   </tr>
